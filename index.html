@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profesjonalne testowanie oprogramowania – tester QA na JDG. Manualne i automatyczne testy, API, regresja.">
+  <title>AutoForge QA | Testowanie oprogramowania</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">
+        <span class="text-primary">AutoForge</span> QA
+      </a>
+
+      <!-- Przyciski akcji na mobile (motyw + hamburger obok siebie) -->
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button id="themeToggle" class="btn btn-link nav-link p-2" title="Przełącz motyw" aria-label="Przełącz jasny/ciemny motyw">
+          <i class="bi bi-moon-stars" id="themeIcon"></i>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Otwórz menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1 gap-lg-2 pt-3 pt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#hero">Start</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Usługi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">O mnie</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Projekty</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontakt</a></li>
+          <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+            <a class="btn btn-primary btn-sm px-3 py-2 py-lg-1 w-100 w-lg-auto" href="#contact">Zapytaj o wycenę</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center gy-4 gy-lg-5">
+        <div class="col-lg-7 text-center text-lg-start">
+          <span class="badge bg-primary-subtle text-primary mb-3 px-3 py-2">AutoForge QA • Testowanie oprogramowania</span>
+          <h1 class="display-5 fw-bold mb-3">
+            Profesjonalne testowanie<br class="d-none d-sm-inline">
+            <span class="text-primary">oprogramowania</span>
+          </h1>
+          <p class="lead text-secondary mb-4">
+            Pomagam firmom dostarczać stabilne i wysokiej jakości produkty.
+            Testy manualne, automatyzacja, API i regresja — wszystko w ramach jednoosobowej działalności gospodarczej.
+          </p>
+          <div class="d-grid d-sm-flex justify-content-center justify-content-lg-start gap-3">
+            <a href="#contact" class="btn btn-primary btn-lg px-4">
+              Skontaktuj się
+            </a>
+            <a href="#services" class="btn btn-outline-secondary btn-lg px-4">
+              Zobacz usługi
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-card p-4 p-md-5 rounded-4 shadow-sm">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="avatar-placeholder rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                <i class="bi bi-person-fill fs-3 text-primary"></i>
+              </div>
+              <div>
+                <h5 class="mb-0 fw-semibold">AutoForge QA</h5>
+                <small class="text-secondary">QA Engineer / Tester</small>
+              </div>
+            </div>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-2 d-flex align-items-start"><i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i><span>Testy manualne i eksploracyjne</span></li>
+              <li class="mb-2 d-flex align-items-start"><i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i><span>Automatyzacja (Selenium / Playwright)</span></li>
+              <li class="mb-2 d-flex align-items-start"><i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i><span>Testy API i integracyjne</span></li>
+              <li class="mb-0 d-flex align-items-start"><i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i><span>Raportowanie i dokumentacja</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="py-5 py-lg-6">
+    <div class="container">
+      <div class="text-center mb-4 mb-lg-5">
+        <h2 class="fw-bold">Usługi</h2>
+        <p class="text-secondary col-lg-7 mx-auto">
+          Kompleksowe wsparcie jakości oprogramowania dopasowane do potrzeb małych i średnich projektów.
+        </p>
+      </div>
+
+      <div class="row g-3 g-md-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-search fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Testy manualne</h5>
+            <p class="text-secondary mb-0">
+              Testy funkcjonalne, eksploracyjne, regresyjne oraz sprawdzanie zgodności z wymaganiami biznesowymi.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-robot fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Automatyzacja testów</h5>
+            <p class="text-secondary mb-0">
+              Budowa i utrzymanie skryptów automatycznych (Selenium, Playwright, Cypress) – oszczędność czasu i stabilność.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-hdd-network fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Testy API</h5>
+            <p class="text-secondary mb-0">
+              Weryfikacja endpointów REST/GraphQL, walidacja odpowiedzi, testy kontraktowe i wydajnościowe.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-phone fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Testy mobilne & web</h5>
+            <p class="text-secondary mb-0">
+              Testowanie aplikacji webowych i mobilnych na różnych urządzeniach i przeglądarkach.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-clipboard-check fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Dokumentacja & raporty</h5>
+            <p class="text-secondary mb-0">
+              Tworzenie planów testów, przypadków testowych, raportów z defektów i rekomendacji jakości.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-people fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Wsparcie projektowe</h5>
+            <p class="text-secondary mb-0">
+              Współpraca z zespołami deweloperskimi, udział w daily, review wymagań i dbanie o jakość od początku.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="py-5 py-lg-6 bg-light">
+    <div class="container">
+      <div class="row align-items-center gy-4 gy-lg-5">
+        <div class="col-lg-5">
+          <div class="about-image rounded-4 overflow-hidden shadow-sm">
+            <!-- Placeholder – zamień na swoje zdjęcie -->
+            <div class="placeholder-img d-flex align-items-center justify-content-center">
+              <i class="bi bi-person-bounding-box display-1 text-primary opacity-50"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <h2 class="fw-bold mb-3">O mnie</h2>
+          <p class="text-secondary mb-4">
+            Jestem testerem oprogramowania prowadzącym jednoosobową działalność gospodarczą.
+            Specjalizuję się w zapewnianiu jakości aplikacji webowych i mobilnych.
+            Pracuję zarówno z małymi startupami, jak i średnimi firmami, które potrzebują elastycznego i konkretnego wsparcia QA.
+          </p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-6">
+              <div class="stat-box p-3 rounded-3 bg-white border text-center">
+                <div class="fs-3 fw-bold text-primary">X+</div>
+                <small class="text-secondary">Projektów</small>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-box p-3 rounded-3 bg-white border text-center">
+                <div class="fs-3 fw-bold text-primary">X lat</div>
+                <small class="text-secondary">Doświadczenia</small>
+              </div>
+            </div>
+          </div>
+
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2 d-flex align-items-start"><i class="bi bi-check2 text-primary me-2 mt-1"></i><span>ISTQB Foundation (lub inny certyfikat)</span></li>
+            <li class="mb-2 d-flex align-items-start"><i class="bi bi-check2 text-primary me-2 mt-1"></i><span>Doświadczenie w Agile / Scrum</span></li>
+            <li class="mb-0 d-flex align-items-start"><i class="bi bi-check2 text-primary me-2 mt-1"></i><span>Narzędzia: Jira, TestRail, Postman, Playwright…</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJEKTY (uproszczone) ========== -->
+  <section id="portfolio" class="py-5 py-lg-6">
+    <div class="container">
+      <div class="text-center mb-4 mb-lg-5">
+        <h2 class="fw-bold">Projekty</h2>
+        <p class="text-secondary col-lg-6 mx-auto">
+          Przykładowe obszary, w których wspieram jakość oprogramowania.
+        </p>
+      </div>
+
+      <div class="row g-3 justify-content-center">
+        <div class="col-md-6 col-lg-4">
+          <div class="project-item d-flex align-items-center gap-3 p-3 rounded-3 border h-100">
+            <div class="project-icon">
+              <i class="bi bi-laptop text-primary"></i>
+            </div>
+            <div>
+              <h6 class="mb-0 fw-semibold">Aplikacje webowe</h6>
+              <small class="text-secondary">Testy funkcjonalne i automatyzacja</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="project-item d-flex align-items-center gap-3 p-3 rounded-3 border h-100">
+            <div class="project-icon">
+              <i class="bi bi-phone text-primary"></i>
+            </div>
+            <div>
+              <h6 class="mb-0 fw-semibold">Aplikacje mobilne</h6>
+              <small class="text-secondary">iOS / Android – testy manualne</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="project-item d-flex align-items-center gap-3 p-3 rounded-3 border h-100">
+            <div class="project-icon">
+              <i class="bi bi-hdd-network text-primary"></i>
+            </div>
+            <div>
+              <h6 class="mb-0 fw-semibold">API & integracje</h6>
+              <small class="text-secondary">REST, GraphQL, testy kontraktowe</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="project-item d-flex align-items-center gap-3 p-3 rounded-3 border h-100">
+            <div class="project-icon">
+              <i class="bi bi-arrow-repeat text-primary"></i>
+            </div>
+            <div>
+              <h6 class="mb-0 fw-semibold">Regresja & CI</h6>
+              <small class="text-secondary">Automatyzacja w pipeline</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="py-5 py-lg-6 bg-light">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center mb-4 mb-lg-5">
+          <h2 class="fw-bold">Kontakt</h2>
+          <p class="text-secondary">
+            Masz projekt i potrzebujesz wsparcia QA? Napisz – odpowiem najszybciej jak to możliwe.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-5">
+          <div class="contact-info p-4 rounded-4 bg-white border h-100">
+            <h5 class="fw-semibold mb-4">Dane kontaktowe</h5>
+
+            <div class="d-flex align-items-start gap-3 mb-4">
+              <i class="bi bi-envelope text-primary fs-5 mt-1"></i>
+              <div class="text-break">
+                <div class="fw-medium">Email</div>
+                <a href="mailto:twoj@email.pl" class="text-secondary text-decoration-none">twoj@email.pl</a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3 mb-4">
+              <i class="bi bi-telephone text-primary fs-5 mt-1"></i>
+              <div>
+                <div class="fw-medium">Telefon</div>
+                <a href="tel:+48123456789" class="text-secondary text-decoration-none">+48 123 456 789</a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3 mb-4">
+              <i class="bi bi-geo-alt text-primary fs-5 mt-1"></i>
+              <div>
+                <div class="fw-medium">Lokalizacja</div>
+                <span class="text-secondary">Polska (praca zdalna / hybrydowa)</span>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3">
+              <i class="bi bi-linkedin text-primary fs-5 mt-1"></i>
+              <div class="text-break">
+                <div class="fw-medium">LinkedIn</div>
+                <a href="#" class="text-secondary text-decoration-none" target="_blank">linkedin.com/in/twojprofil</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="contact-form p-4 rounded-4 bg-white border h-100">
+            <form id="contactForm" onsubmit="return handleSubmit(event)">
+              <div class="mb-3">
+                <label for="name" class="form-label">Imię i nazwisko</label>
+                <input type="text" class="form-control" id="name" required placeholder="Jan Kowalski">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required placeholder="jan@firma.pl">
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Wiadomość</label>
+                <textarea class="form-control" id="message" rows="5" required placeholder="Opisz krótko projekt lub pytanie..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary px-4 py-2 w-100 w-sm-auto">
+                Wyślij wiadomość
+              </button>
+              <p class="small text-secondary mt-3 mb-0">
+                Formularz działa lokalnie (mailto). Na GitHub Pages możesz łatwo podpiąć bezpłatny backend formularzy, np. Formspree lub Web3Forms.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="py-4 border-top">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start gap-2">
+        <div class="text-secondary small">
+          © <span id="year"></span> AutoForge QA. Wszelkie prawa zastrzeżone.
+        </div>
+        <div class="text-secondary small">
+          Hostowane na GitHub Pages
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
