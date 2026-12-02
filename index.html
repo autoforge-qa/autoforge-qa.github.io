@@ -350,25 +350,27 @@
 
         <div class="col-lg-7">
           <div class="contact-form p-4 rounded-4 bg-white border h-100">
-            <form id="contactForm" onsubmit="return handleSubmit(event)">
+            <form id="contactForm">
+              <input type="hidden" name="access_key" value="98903528-bad3-46a6-b481-0e9683d8355f">
+              <input type="hidden" name="subject" value="Nowa wiadomość ze strony AutoForge QA">
+              <input type="checkbox" name="botcheck" class="d-none">
+
               <div class="mb-3">
                 <label for="name" class="form-label">Imię i nazwisko</label>
-                <input type="text" class="form-control" id="name" required placeholder="Jan Kowalski">
+                <input type="text" class="form-control" id="name" name="name" required placeholder="Jan Kowalski">
               </div>
               <div class="mb-3">
                 <label for="email" class="form-label">Email</label>
-                <input type="email" class="form-control" id="email" required placeholder="jan@firma.pl">
+                <input type="email" class="form-control" id="email" name="email" required placeholder="jan@firma.pl">
               </div>
               <div class="mb-3">
                 <label for="message" class="form-label">Wiadomość</label>
-                <textarea class="form-control" id="message" rows="5" required placeholder="Opisz krótko projekt lub pytanie..."></textarea>
+                <textarea class="form-control" id="message" name="message" rows="5" required placeholder="Opisz krótko projekt lub pytanie..."></textarea>
               </div>
-              <button type="submit" class="btn btn-primary px-4 py-2 w-100 w-sm-auto">
+              <button type="submit" id="submitBtn" class="btn btn-primary px-4 py-2 w-100 w-sm-auto">
                 Wyślij wiadomość
               </button>
-              <p class="small text-secondary mt-3 mb-0">
-                Formularz działa lokalnie (mailto). Na GitHub Pages możesz łatwo podpiąć bezpłatny backend formularzy, np. Formspree lub Web3Forms.
-              </p>
+              <div id="formStatus" class="small mt-3" role="status" aria-live="polite"></div>
             </form>
           </div>
         </div>

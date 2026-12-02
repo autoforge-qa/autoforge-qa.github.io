@@ -27,26 +27,44 @@ function setTheme(theme) {
   }
 }
 
-// ===== Formularz (mailto) =====
-function handleSubmit(e) {
-  e.preventDefault();
+// ===== Formularz (Web3Forms) =====
+const contactForm = document.getElementById('contactForm');
+const formStatus = document.getElementById('formStatus');
+const submitBtn = document.getElementById('submitBtn');
 
-  const name = document.getElementById('name').value.trim();
-  const email = document.getElementById('email').value.trim();
-  const message = document.getElementById('message').value.trim();
+if (contactForm) {
+  contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
 
-  const subject = encodeURIComponent(`Wiadomość ze strony – ${name}`);
-  const body = encodeURIComponent(
-    `Imię i nazwisko: ${name}
-Email: ${email}
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Wysyłanie...';
+    formStatus.className = 'small mt-3 text-secondary';
+    formStatus.textContent = 'Przesyłanie wiadomości...';
 
-Wiadomość:
-${message}`
-  );
+    try {
+      const formData = new FormData(contactForm);
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      });
+      const result = await response.json();
 
-  window.location.href = `mailto:twoj@email.pl?subject=${subject}&body=${body}`;
-  e.target.reset();
-  return false;
+      if (result.success) {
+        formStatus.className = 'small mt-3 text-success';
+        formStatus.textContent = 'Dziękuję! Wiadomość została wysłana.';
+        contactForm.reset();
+      } else {
+        formStatus.className = 'small mt-3 text-danger';
+        formStatus.textContent = 'Nie udało się wysłać wiadomości. Spróbuj ponownie lub napisz bezpośrednio na email.';
+      }
+    } catch (error) {
+      formStatus.className = 'small mt-3 text-danger';
+      formStatus.textContent = 'Błąd połączenia. Sprawdź internet i spróbuj ponownie.';
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Wyślij wiadomość';
+    }
+  });
 }
 
 // ===== Płynne przewijanie + zamykanie menu mobilnego =====
