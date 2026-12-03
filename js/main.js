@@ -33,13 +33,23 @@ const formStatus = document.getElementById('formStatus');
 const submitBtn = document.getElementById('submitBtn');
 
 if (contactForm) {
+  const isEn = document.documentElement.lang === 'en';
+  const msg = {
+    sendingBtn: isEn ? 'Sending...' : 'Wysyłanie...',
+    sendingText: isEn ? 'Sending message...' : 'Przesyłanie wiadomości...',
+    success: isEn ? 'Thank you! Your message has been sent.' : 'Dziękuję! Wiadomość została wysłana.',
+    error: isEn ? 'Failed to send message. Please try again or email directly.' : 'Nie udało się wysłać wiadomości. Spróbuj ponownie lub napisz bezpośrednio na email.',
+    network: isEn ? 'Connection error. Please check your internet and try again.' : 'Błąd połączenia. Sprawdź internet i spróbuj ponownie.',
+    defaultBtn: isEn ? 'Send Message' : 'Wyślij wiadomość'
+  };
+
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     submitBtn.disabled = true;
-    submitBtn.textContent = 'Wysyłanie...';
+    submitBtn.textContent = msg.sendingBtn;
     formStatus.className = 'small mt-3 text-secondary';
-    formStatus.textContent = 'Przesyłanie wiadomości...';
+    formStatus.textContent = msg.sendingText;
 
     try {
       const formData = new FormData(contactForm);
@@ -51,18 +61,18 @@ if (contactForm) {
 
       if (result.success) {
         formStatus.className = 'small mt-3 text-success';
-        formStatus.textContent = 'Dziękuję! Wiadomość została wysłana.';
+        formStatus.textContent = msg.success;
         contactForm.reset();
       } else {
         formStatus.className = 'small mt-3 text-danger';
-        formStatus.textContent = 'Nie udało się wysłać wiadomości. Spróbuj ponownie lub napisz bezpośrednio na email.';
+        formStatus.textContent = msg.error;
       }
     } catch (error) {
       formStatus.className = 'small mt-3 text-danger';
-      formStatus.textContent = 'Błąd połączenia. Sprawdź internet i spróbuj ponownie.';
+      formStatus.textContent = msg.network;
     } finally {
       submitBtn.disabled = false;
-      submitBtn.textContent = 'Wyślij wiadomość';
+      submitBtn.textContent = msg.defaultBtn;
     }
   });
 }

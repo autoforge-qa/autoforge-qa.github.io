@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AutoForge QA – QA Engineer with 6+ years of experience. E2E, API, banking, web and mobile software testing.">
+  <title>AutoForge QA | Software Testing</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">
+        <span class="text-primary">AutoForge</span> QA
+      </a>
+
+      <!-- Action buttons (language + theme + hamburger) -->
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <a href="../" class="btn btn-outline-secondary btn-sm px-2 py-1 fw-semibold" title="Wersja polska" aria-label="Przełącz na język polski">PL</a>
+        <button id="themeToggle" class="btn btn-link nav-link p-2" title="Toggle theme" aria-label="Toggle light/dark theme">
+          <i class="bi bi-moon-stars" id="themeIcon"></i>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1 gap-lg-2 pt-3 pt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+            <a class="btn btn-primary btn-sm px-3 py-2 py-lg-1 w-100 w-lg-auto" href="#contact">Get a Quote</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center gy-4 gy-lg-5">
+        <div class="col-lg-7 text-center text-lg-start">
+          <span class="badge bg-primary-subtle text-primary mb-3 px-3 py-2">AutoForge QA • QA Engineer • Banking, API & E2E</span>
+          <h1 class="display-5 fw-bold mb-3">
+            Professional software<br class="d-none d-sm-inline">
+            <span class="text-primary">testing</span>
+          </h1>
+          <p class="lead text-secondary mb-4">
+            Over 6 years of experience ensuring quality in complex banking systems, mobile and web applications, and backend services. Supporting IT teams as an independent B2B contractor.
+          </p>
+          <div class="d-grid d-sm-flex justify-content-center justify-content-lg-start gap-3">
+            <a href="#contact" class="btn btn-primary btn-lg px-4">
+              Contact Me
+            </a>
+            <a href="#services" class="btn btn-outline-secondary btn-lg px-4">
+              View Services
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-card p-4 p-md-5 rounded-4 shadow-sm">
+            <div class="text-center mb-4">
+              <img src="../img/avatar.jpg" alt="AutoForge QA" width="160" height="160" class="rounded-circle object-fit-cover border border-2 border-primary-subtle shadow-sm mb-3">
+              <h4 class="mb-1 fw-semibold">AutoForge QA</h4>
+              <p class="text-secondary small mb-0">Test Engineer / QA Specialist</p>
+            </div>
+            <hr class="border-secondary opacity-25 my-4">
+            <ul class="list-unstyled mb-0">
+              <li class="mb-2 d-flex align-items-start"><i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i><span>E2E, functional & regression testing</span></li>
+              <li class="mb-2 d-flex align-items-start"><i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i><span>API testing (REST, XML/XSD) – Postman, Bruno, SoapUI</span></li>
+              <li class="mb-2 d-flex align-items-start"><i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i><span>Log & data analysis – Splunk, Kibana, SQL</span></li>
+              <li class="mb-0 d-flex align-items-start"><i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i><span>Test automation (Selenium / Java) & mentoring</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="py-5 py-lg-6">
+    <div class="container">
+      <div class="text-center mb-4 mb-lg-5">
+        <h2 class="fw-bold">Services</h2>
+        <p class="text-secondary col-lg-7 mx-auto">
+          Comprehensive software quality assurance – from requirements analysis and backend testing to Agile delivery.
+        </p>
+      </div>
+
+      <div class="row g-3 g-md-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-diagram-3 fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Functional & E2E Testing</h5>
+            <p class="text-secondary mb-0">
+              Designing and executing end-to-end scenarios and regression suites across complex, multi-system environments.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-hdd-network fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">API & Backend Testing</h5>
+            <p class="text-secondary mb-0">
+              Validating REST and SOAP services (Postman, Bruno, SoapUI), preparing XML/XSD payloads, and analyzing logs in Splunk and Kibana.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-robot fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Test Automation</h5>
+            <p class="text-secondary mb-0">
+              Automating test scenarios and test data generation using Selenium WebDriver in Java and low-code frameworks.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-phone fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Mobile & Web Testing</h5>
+            <p class="text-secondary mb-0">
+              Testing web and mobile applications (WebView, Huawei Mobile Services integrations, Android Logcat debugging).
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-clipboard-check fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Requirements & Documentation</h5>
+            <p class="text-secondary mb-0">
+              Reviewing business and technical requirements, creating test plans, process diagrams (draw.io), and managing defects in Jira.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card h-100 p-4 rounded-4 border">
+            <div class="icon-box mb-3">
+              <i class="bi bi-people fs-3 text-primary"></i>
+            </div>
+            <h5 class="fw-semibold">Agile Support & Mentoring</h5>
+            <p class="text-secondary mb-0">
+              Working in Scrum and SAFe teams, presenting Sprint Reviews (DEMO), and onboarding/mentoring junior QA engineers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="py-5 py-lg-6 bg-light">
+    <div class="container">
+      <div class="row align-items-center gy-4 gy-lg-5">
+        <div class="col-lg-5">
+          <div class="hero-card p-4 p-md-5 rounded-4 shadow-sm">
+            <h5 class="fw-semibold mb-3"><i class="bi bi-tools text-primary me-2"></i>Tech Stack</h5>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">Postman</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">Bruno</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">SoapUI</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">REST / XML / XSD</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">Selenium WebDriver</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">Java</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">Splunk</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">Elasticsearch / Kibana</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">SQL</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">Jira</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">draw.io</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">Android Logcat</span>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2">Scrum / SAFe</span>
+            </div>
+            <p class="small text-secondary mb-0">
+              Beyond daily QA work, I also build custom backend tools (FastAPI, Telegram bots) with AI assistance.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <h2 class="fw-bold mb-3">About Me</h2>
+          <p class="text-secondary mb-4">
+            I am a QA Engineer with over 6 years of experience operating as an independent B2B contractor. I specialize in testing complex backend systems, banking platforms, and web/mobile applications. My legal background and years in regulated industries translate into thorough business requirements analysis and precise documentation.
+          </p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-6">
+              <div class="stat-box p-3 rounded-3 bg-white border text-center">
+                <div class="fs-3 fw-bold text-primary">6+ yrs</div>
+                <small class="text-secondary">QA Experience</small>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-box p-3 rounded-3 bg-white border text-center">
+                <div class="fs-3 fw-bold text-primary">3 sectors</div>
+                <small class="text-secondary">Banking, EV, IT</small>
+              </div>
+            </div>
+          </div>
+
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2 d-flex align-items-start"><i class="bi bi-check2 text-primary me-2 mt-1"></i><span>Hands-on experience in Agile methodologies (Scrum, SAFe)</span></li>
+            <li class="mb-2 d-flex align-items-start"><i class="bi bi-check2 text-primary me-2 mt-1"></i><span>Master of Laws degree – strong precision in requirements analysis</span></li>
+            <li class="mb-0 d-flex align-items-start"><i class="bi bi-check2 text-primary me-2 mt-1"></i><span>Mentoring junior testers and leading Sprint Review (DEMO) sessions</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="portfolio" class="py-5 py-lg-6">
+    <div class="container">
+      <div class="text-center mb-4 mb-lg-5">
+        <h2 class="fw-bold">Projects & Domains</h2>
+        <p class="text-secondary col-lg-6 mx-auto">
+          Selected domains and initiatives where I was responsible for software quality.
+        </p>
+      </div>
+
+      <div class="row g-3 justify-content-center">
+        <div class="col-md-6">
+          <div class="project-item d-flex align-items-start gap-3 p-4 rounded-3 border h-100">
+            <div class="project-icon mt-1">
+              <i class="bi bi-bank text-primary"></i>
+            </div>
+            <div>
+              <h6 class="mb-1 fw-semibold">Banking & Credit Scoring Systems</h6>
+              <small class="text-secondary">E2E and REST API testing (Postman, Bruno) in multi-system environments, XML/XSD validation, log analysis in Splunk, and process diagrams in draw.io.</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="project-item d-flex align-items-start gap-3 p-4 rounded-3 border h-100">
+            <div class="project-icon mt-1">
+              <i class="bi bi-ev-station text-primary"></i>
+            </div>
+            <div>
+              <h6 class="mb-1 fw-semibold">Electromobility (EV)</h6>
+              <small class="text-secondary">Hardware and software testing of EV charging stations, backend service verification, and system specification analysis.</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="project-item d-flex align-items-start gap-3 p-4 rounded-3 border h-100">
+            <div class="project-icon mt-1">
+              <i class="bi bi-phone text-primary"></i>
+            </div>
+            <div>
+              <h6 class="mb-1 fw-semibold">Mobile Banking (HMS)</h6>
+              <small class="text-secondary">Integration testing of a mobile banking app with Huawei Mobile Services (in collaboration with backend teams), functional, regression, and SQL testing.</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="project-item d-flex align-items-start gap-3 p-4 rounded-3 border h-100">
+            <div class="project-icon mt-1">
+              <i class="bi bi-code-slash text-primary"></i>
+            </div>
+            <div>
+              <h6 class="mb-1 fw-semibold">Personal Project: FastAPI + Telegram Bot</h6>
+              <small class="text-secondary">Independently built (with AI assistance) FastAPI backend for managing class bookings, integrated with a Telegram bot automating scheduling.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="py-5 py-lg-6 bg-light">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center mb-4 mb-lg-5">
+          <h2 class="fw-bold">Contact</h2>
+          <p class="text-secondary">
+            Have a project and need QA support? Send a message – I will reply as soon as possible.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-5">
+          <div class="contact-info p-4 rounded-4 bg-white border h-100">
+            <h5 class="fw-semibold mb-4">Contact Details</h5>
+
+            <div class="d-flex align-items-start gap-3 mb-4">
+              <i class="bi bi-envelope text-primary fs-5 mt-1"></i>
+              <div class="text-break">
+                <div class="fw-medium">Email</div>
+                <a href="mailto:twoj@email.pl" class="text-secondary text-decoration-none">twoj@email.pl</a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3 mb-4">
+              <i class="bi bi-telephone text-primary fs-5 mt-1"></i>
+              <div>
+                <div class="fw-medium">Phone</div>
+                <a href="tel:+48123456789" class="text-secondary text-decoration-none">+48 123 456 789</a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3 mb-4">
+              <i class="bi bi-geo-alt text-primary fs-5 mt-1"></i>
+              <div>
+                <div class="fw-medium">Location</div>
+                <span class="text-secondary">Warsaw, Poland (remote / hybrid)</span>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3">
+              <i class="bi bi-linkedin text-primary fs-5 mt-1"></i>
+              <div class="text-break">
+                <div class="fw-medium">LinkedIn</div>
+                <a href="#" class="text-secondary text-decoration-none" target="_blank">linkedin.com/in/twojprofil</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="contact-form p-4 rounded-4 bg-white border h-100">
+            <form id="contactForm">
+              <input type="hidden" name="access_key" value="98903528-bad3-46a6-b481-0e9683d8355f">
+              <input type="hidden" name="subject" value="New message from AutoForge QA (EN)">
+              <input type="checkbox" name="botcheck" class="d-none">
+
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" name="name" required placeholder="John Doe">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" required placeholder="john@company.com">
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5" required placeholder="Briefly describe your project or question..."></textarea>
+              </div>
+              <button type="submit" id="submitBtn" class="btn btn-primary px-4 py-2 w-100 w-sm-auto">
+                Send Message
+              </button>
+              <div id="formStatus" class="small mt-3" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="py-4 border-top">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start gap-2">
+        <div class="text-secondary small">
+          © <span id="year"></span> AutoForge QA. All rights reserved.
+        </div>
+        <div class="text-secondary small">
+          Hosted on GitHub Pages
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js?v=3"></script>
+</body>
+</html>
